@@ -29,6 +29,9 @@ A few things that went into it:
 - Bilingual Arabic/English experiences with right-to-left (RTL) layout support
 - End-to-end architecture spanning web storefront, mobile clients, and REST APIs
 
+<a href="https://apps.apple.com/us/app/%D8%A8%D8%B3%D9%87%D9%88%D9%84%D8%A9-bishola/id6751427088"><img src="https://img.shields.io/badge/Download_on_the-App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the App Store"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.bishola.app&hl=en"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"/></a>
+
 [Live Site](https://bishola.com/en) • [Portfolio](https://www.abdullahalhasan.online/)
 
 ---
