@@ -1,96 +1,85 @@
 <h1 align="center">Hi 👋, I'm Abdullah Alhasan</h1>
-<h3 align="center">Software Engineer | Full Stack Web & Mobile Developer</h3>
+<h3 align="center">Full-Stack & Mobile Software Engineer • Founder of Bishola</h3>
+<p align="center">React • Next.js • TypeScript • NestJS • Laravel • React Native</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdullah-alhasan-730485236/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.abdullahalhasan.online/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:abdallahalhsan2@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/normal-badge.png?username=abdullaho7&style=flat-square&color=blue" alt="Profile Views"/>
+  <a href="https://www.abdullahalhasan.online/"><img src="https://img.shields.io/badge/Portfolio-abdullahalhasan.online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/abdullah-alhasan-730485236/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:abdallahalhasan2@gmail.com"><img src="https://img.shields.io/badge/Email-abdallahalhasan2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+I'm a full-stack web and mobile engineer experienced in taking products from architecture to production. Most of my work spans React, Next.js, and TypeScript on the frontend and mobile side with React Native (plus Flutter), paired with NestJS, Node.js, and Laravel backends.
 
-- 🔭 Currently working on **Full Stack Web Development**
-- 🌱 Learning and building with **React Native**
-- 👯 Open to collaborate on **Web & Mobile Applications**
-- 📝 Sharing tech insights on [LinkedIn](https://www.linkedin.com/in/abdullah-alhasan-730485236/)
-- 💬 Ask me about **React, Next.js, Laravel, SQL, MySQL**
+I'm the founder behind **Bishola**, and I've also shipped multi-module ERP systems, real-time auction marketplaces, and AI-assisted clinical software across remote and on-site teams.
+
+I'm comfortable owning end-to-end delivery—API design, relational/document databases, RTL localization, Docker, and CI/CD workflows.
 
 ---
 
-## 📊 GitHub Stats
+### Featured project
 
-<p align="center">
-  <a href="https://github.com/abdullaho7">
-    <img src="https://github-readme-stats.vercel.app/api?username=abdullaho7&show_icons=true&theme=dark&hide_border=true" height="180" alt="GitHub Stats"/>
-  </a>
-  <a href="https://github.com/abdullaho7">
-    <img src="https://streak-stats.demolab.com?user=abdullaho7&theme=dark&hide_border=true" height="180" alt="Streak Stats"/>
-  </a>
-</p>
+**Bishola**  
+A car-sharing and marketplace ecosystem built with a Next.js SSR web experience, React Native iOS/Android apps, and a NestJS + PostgreSQL backend.
 
-<p align="center">
-  <a href="https://github.com/abdullaho7">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdullaho7&theme=github-dark&hide_border=true" alt="Contribution Graph"/>
-  </a>
-</p>
+A few things that went into it:
+
+- JWT role-based authentication and an admin moderation dashboard
+- Bilingual Arabic/English experiences with right-to-left (RTL) layout support
+- End-to-end architecture spanning web storefront, mobile clients, and REST APIs
+
+[Live Site](https://bishola.com/en) • [Portfolio](https://www.abdullahalhasan.online/)
 
 ---
 
-## 🛠️ Languages & Tools
+### Experience & selected work
 
-### 🌐 Frontend
+- **OnPoint (Remote)**: Architected and built enterprise web platforms and multi-portal dashboards with React 19, Next.js, TypeScript, and Tailwind CSS—including a 17-module ERP system, SignalR real-time auctions, digital wallets, and bilingual RTL interfaces.
+- **Zimam (Remote, Jan 2026 – Aug 2026)**: Built full-stack web applications, scalable REST APIs, third-party integrations, and responsive React/TypeScript interfaces.
+- **Idigitek (On-site, Jan 2025 – 2026)**: Developed and maintained full-stack web applications, APIs, testing/debugging workflows, and database/cloud optimizations.
+- **Chirper**: Full-stack chiropractic and clinical management platform (Laravel 11, Inertia.js, React, TypeScript, MySQL, Pest) with EHR, SOAP notes, multi-clinic management, and an AI clinical assistant.
+- **Rafeej & Marketplaces**: Multi-portal delivery and auction platforms featuring SignalR live updates, OpenAPI TypeScript codegen, Zod validation, and role-based dashboards.
+
+---
+
+### Tools I use most
+
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,ts,js,tailwind,redux" alt="Frontend Tools"/>
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="36" height="36" alt="React" title="React"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="36" height="36" alt="NestJS" title="NestJS"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="36" height="36" alt="Laravel" title="Laravel"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="36" height="36" alt="PHP" title="PHP"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux"/>
 </p>
 
-### ⚙️ Backend & Databases
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,mongodb,mysql,postgres,firebase" alt="Backend & Database Tools"/>
-  </a>
-</p>
+I also work with Flutter, Redis/Firebase tooling, Jest/Vitest/Pest, and GitHub Actions / GitLab CI.
 
-### 📱 Mobile
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=reactnative" alt="Mobile Tools"/>
-  </a>
-</p>
+---
 
-### ☁️ DevOps & Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,aws,linux,git" alt="DevOps & Infrastructure Tools"/>
-  </a>
-</p>
+### GitHub stats
 
-### 🐍 Languages
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python" alt="Programming Languages"/>
+<p align="center">
+  <a href="https://github.com/Abdullah07">
+    <img src="https://github-readme-stats.vercel.app/api?username=Abdullah07&show_icons=true&theme=dark&hide_border=true" height="170" alt="GitHub Stats"/>
+  </a>
+  <a href="https://github.com/Abdullah07">
+    <img src="https://streak-stats.demolab.com?user=Abdullah07&theme=dark&hide_border=true" height="170" alt="Streak Stats"/>
   </a>
 </p>
 
 ---
 
-## 🧠 Daily.dev
+### Get in touch
 
-<p align="center">
-  <a href="https://app.daily.dev/abdullahalhasan">
-    <img src="https://api.daily.dev/devcards/v2/UDHA5AiMmp5MdX6XLHzl8.png?type=default&r=kzz" width="360" alt="Daily.dev Dev Card"/>
-  </a>
-</p>
+Email is the best way to reach me: [abdallahalhasan2@gmail.com](mailto:abdallahalhasan2@gmail.com). I work in Arabic, English, and Turkish.
